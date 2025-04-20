@@ -11,6 +11,6 @@ Create a easy and fast to use task manager.
 
 ## Goals Ideas
 
-Integrate it with platforms like Github for things like "GitHub contribution metas".
+-   Integrate it with platforms like Github for things like "GitHub contribution metas".
 
-Create some sort of gamification.
+-   Create some sort of gamification.
