@@ -1,3 +1,3 @@
 # Data modeling diagram
 
-![data-modeling drawio](https://github.com/user-attachments/assets/8dd922d8-0837-4854-bc0c-d49c68ac12c4)
+![data-modeling drawio](https://github.com/user-attachments/assets/89009515-c85d-4dd7-8c0a-e2630401b2f9)
