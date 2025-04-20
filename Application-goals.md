@@ -2,7 +2,7 @@
 
 Create a easy and fast to use task manager.
 
-# Goals List
+## Goals List
 
 - The user will log in or create his profile.
 
@@ -10,7 +10,7 @@ Create a easy and fast to use task manager.
 
 - The user can create recurring tasks for the week.
 
-# Goals Ideas
+## Goals Ideas
 
 Integrate it with Github for things like "GitHub contribution metas".
 
