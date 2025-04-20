@@ -4,14 +4,13 @@ Create a easy and fast to use task manager.
 
 ## Goals List
 
-- The user will log in or create his profile.
-
-- The user can create tasks for the days.
-
-- The user can create recurring tasks for the week.
+-   User can create his profile and/or log in.
+-   User can have many tasks.
+-   User can have recurring tasks during the week.
+-   User can have tasks that can be concluded during the day and tasks that need to be concluded in a specific hour.
 
 ## Goals Ideas
 
-Integrate it with Github for things like "GitHub contribution metas".
+Integrate it with platforms like Github for things like "GitHub contribution metas".
 
 Create some sort of gamification.
